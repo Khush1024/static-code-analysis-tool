@@ -1,2 +1,3 @@
-var name = "jerry"  // Using var and double quotes
-console.log(name) 
+const formatGreeting = (name) => `Hello, ${name}!`;
+
+export { formatGreeting };
